@@ -1,8 +1,7 @@
-Run main.py, and follow the instructions on the window.
+Run `main.py` (with dependencies from `requirements.txt`), and follow the setup checklist on the main window.
 
+This application loads Mario Super Sluggers teams from `saves/*.json` (see `saves/readme.md` for the Comets League Baseball Lineup Builder format) or its Team Manager, then automatically enters those teams into Dolphin.
 
-This application allows users to add Mario Super Sluggers teams to the register, then automatically input those teams into the game.
+By default, the automation stops after entering the teams and rules (before the game starts). Enable the "Auto-start game" checkbox near the `Run it!` button to press start automatically once team entry is complete.
 
-By default, the automation stops after entering the teams and rules (before the game starts). Enable the "Auto-start game" checkbox near the Run it! button to have it press start automatically once team entry is complete. The default for this toggle is off to avoid starting the game until you confirm everything looks right.
-
-The main window lists the Dolphin Gecko codes, and the "Copy Gecko codes" button copies them to your clipboard for easy pasting into Dolphin.
+Use the **Copy Gecko codes** button on the main window to copy the required Dolphin Gecko codes to your clipboard for pasting into Dolphin.

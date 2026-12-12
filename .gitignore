@@ -1,3 +1,5 @@
 options.json
 teams.json
 __pycache__/
+.idea/
+saves/*.json
